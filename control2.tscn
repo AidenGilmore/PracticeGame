@@ -1,0 +1,71 @@
+[gd_scene load_steps=2 format=3 uid="uid://cd7jx4ngto68c"]
+
+[ext_resource type="Theme" uid="uid://bfpek2sw6k5y5" path="res://30main.tres" id="1_4g44v"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer"]
+layout_mode = 2
+color = Color(0.72673184, 0.7267317, 0.7267317, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 391.0
+offset_right = 805.0
+offset_bottom = 647.0
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button4" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button5" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button6" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_4g44v")
+text = "Upgrade
+$10"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 501.0
+offset_right = 303.0
+offset_bottom = 613.0
+theme = ExtResource("1_4g44v")
+text = "Back"

@@ -1,0 +1,71 @@
+Game Development Requirements
+Objective: Create a functional, playable game that demonstrates the programming concepts and
+Godot skills listed below. The theme, mechanics, appearance, and overall design are entirely
+up to you.
+
+Every requirement must be implemented in your own code.
+1. GDScript Fundamentals
+	- [ ] Declare variables using var.
+	- [ ] Declare constants using const.
+	- [ ] Use strings, integers, and booleans.
+	- [ ] Create and manipulate arrays.
+	- [ ] Access array elements using indexes.
+	- [ ] Use null where appropriate.
+2. Functions
+	- [ ] Create custom functions using func.
+	- [ ] Call functions from other functions.
+	- [ ] Create functions that accept parameters.
+	- [ ] Use multiple parameters in at least one function.
+	- [ ] Create a function that returns a value.
+	- [ ] Use the returned value in another part of the program.
+3. Object-Oriented Programming
+	- [ ] Create a custom class using class_name.
+	- [ ] Use inheritance with extends.
+	- [ ] Create and access variables belonging to a class.
+	- [ ] Access variables and functions belonging to another object.
+	- [ ] Use self to reference the current object.
+4. Arrays and Loops
+	- [ ] Create an array containing multiple elements.
+	- [ ] Add elements to an array using append().
+	- [ ] Add elements from another array using append_array().
+	- [ ] Access elements using their indexes.
+	- [ ] Use a for loop to iterate through an array.
+	- [ ] Use a nested array (an array containing other arrays).
+5. Conditional Logic
+	- [ ] Use if, elif, and else.
+	- [ ] Compare values using comparison operators.
+	- [ ] Check whether a string is empty.
+	- [ ] Use logical operators to combine conditions.
+	- [ ] Use conditional logic to determine whether an action is allowed.
+6. Godot Scene Tree
+	- [ ] Understand parent-child node relationships.
+	- [ ] Retrieve child nodes using get_children().
+	- [ ] Identify node types using get_class().
+	- [ ] Retrieve node names using get_name().
+	- [ ] Access children of children.
+	- [ ] Use node references to interact with other nodes.
+7. UI Interaction
+	- [ ] Use at least two different types of UI input elements.
+	- [ ] Retrieve user input using get_text().
+	- [ ] Modify UI elements through their properties.
+	- [ ] Access and modify the .text property.
+	- [ ] Identify UI elements by their names.
+	- [ ] Use a button or other interactive element to trigger a function.
+8. Global Data
+	- [ ] Create or use an Autoload (global script).
+	- [ ] Declare global variables.
+	- [ ] Access global variables from another script.
+	- [ ] Modify global variables from another script.
+	- [ ] Share information between different scenes.
+9. Godot Initialization
+	- [ ] Use _ready() to initialize a scene.
+	- [ ] Create a custom initialization function.
+	- [ ] Pass information into a function when initializing a scene.
+	- [ ] Use multiple initialization parameters.
+	- [ ] Reference another scene using its resource path.
+10. Code Comprehension
+	- [ ] Use print() to debug and inspect variables.
+	- [ ] Understand the order in which functions execute.
+	- [ ] Understand variable scope.
+	- [ ] Understand how information moves between scripts.
+	- [ ] Be able to explain what each major section of your code does.

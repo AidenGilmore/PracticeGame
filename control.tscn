@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://bj08wsam6udki"]
+
+[ext_resource type="Theme" path="res://30main.tres" id="1_0fbet"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer"]
+layout_mode = 2
+color = Color(0.72673184, 0.7267317, 0.7267317, 1)
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 271.0
+offset_top = 290.0
+offset_right = 600.0
+offset_bottom = 360.0
+theme = ExtResource("1_0fbet")
+text = "Click"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 289.0
+offset_top = 43.0
+offset_right = 447.0
+offset_bottom = 112.0
+theme = ExtResource("1_0fbet")
+text = "$0"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 918.0
+offset_top = 452.0
+offset_right = 1113.0
+offset_bottom = 602.0
+theme = ExtResource("1_0fbet")
+text = "Shop"
